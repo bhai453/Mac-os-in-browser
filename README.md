@@ -24,3 +24,4 @@ A macOS-inspired desktop environment built entirely with HTML, CSS, and JavaScri
 This is an unofficial macOS-inspired web project. It is not affiliated with or endorsed by Apple.
 
 **No installation. No setup. Just open and use.**
+file:///C:/Users/pagal/Downloads/v.html
